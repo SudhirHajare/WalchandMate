@@ -1,4 +1,5 @@
 import { useState, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import HomePage from './components/HomePage';
 import VideoChat from './components/VideoChat';
 
@@ -20,6 +21,7 @@ function App() {
       ) : (
         <HomePage onStartChat={handleStartChat} />
       )}
+      <Analytics />
     </div>
   );
 }
